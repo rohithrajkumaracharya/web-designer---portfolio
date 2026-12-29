@@ -1,0 +1,1363 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rohith Acharya — Artist &amp; Website Designer</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="d40108597dcd5d55===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'pigment-terracotta': '#C2410C',
+        'pigment-teal': '#0F766E',
+        'pigment-ochre': '#CA8A04',
+        'pigment-espresso': '#292524',
+        'linen-canvas': '#F5EFE6',
+        'light-primary': '#9B2F00',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#C2410C',
+        'light-on-primary-container': '#FFECE7',
+        'light-secondary': '#006A63',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#99EFE5',
+        'light-on-secondary-container': '#006F67',
+        'light-tertiary': '#744E00',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#946400',
+        'light-on-tertiary-container': '#FFEEDC',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F5EFE6',
+        'light-on-background': '#1E1B1A',
+        'light-surface': '#F5EFE6',
+        'light-surface-dim': '#E1D8D6',
+        'light-surface-bright': '#FAF6EE',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FAF5EE',
+        'light-surface-container': '#EFE8DC',
+        'light-surface-container-high': '#E6DDD0',
+        'light-surface-container-highest': '#DDD3C4',
+        'light-on-surface': '#1E1B1A',
+        'light-surface-variant': '#FFDBD0',
+        'light-on-surface-variant': '#59413A',
+        'light-outline': '#8D7168',
+        'light-outline-variant': '#D5C6BA',
+        'light-inverse-surface': '#342F2E',
+        'light-inverse-on-surface': '#F8EFED',
+        'light-inverse-primary': '#FFB59D',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Syne"', 'sans-serif'],
+        'headline': ['"Syne"', 'sans-serif'],
+        'title': ['"Spline Sans"', 'sans-serif'],
+        'body': ['"Spline Sans"', 'sans-serif'],
+        'label': ['"Space Mono"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '68px', letterSpacing: '-1.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.75px', fontWeight: '800' }],
+        'headline-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-md': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '280ms',
+        'brush-glide': '450ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'brush-glide': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'brush-glide': 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    .paint-cursor-active { cursor: crosshair; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-primary selection:text-light-on-primary">
+
+  <!-- Full-bleed Studio Canvas Layers (Background Linen + Ambient Motif + User Paint) -->
+  <canvas id="studio-bg-canvas" aria-hidden="true" class="fixed inset-0 w-full h-full pointer-events-none z-0"></canvas>
+  <canvas id="studio-paint-canvas" aria-hidden="true" class="fixed inset-0 w-full h-full pointer-events-none z-10"></canvas>
+  <canvas id="studio-brush-canvas" aria-hidden="true" class="fixed inset-0 w-full h-full pointer-events-none z-10"></canvas>
+
+  <div id="page-root" class="relative z-20 min-h-screen flex flex-col">
+
+    <!-- Top Navigation -->
+    <header class="sticky top-0 z-30 bg-light-surface/95 border-b border-light-outline-variant">
+      <div class="max-w-6xl mx-auto px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+        <a href="#hero" class="inline-flex items-center gap-gutter-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary rounded-sm">
+          <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" role="status" aria-label="Live painting active" id="studio-live-dot" class="inline-block w-2.5 h-2.5 rounded-full bg-light-primary"></span>
+          <span data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">RA.</span>
+        </a>
+
+        <nav aria-label="Primary navigation" class="flex items-center gap-gutter-lg">
+          <a href="#work" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Work</span>
+          </a>
+          <a href="#story" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Story</span>
+          </a>
+          <a href="#contact" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Contact</span>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- HERO SECTION -->
+      <section id="hero" class="max-w-6xl mx-auto px-gutter-lg pt-gutter-xl pb-section md:py-section">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+
+          <!-- Left: Painted Name & Intro -->
+          <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+            <div class="flex items-center gap-gutter-sm">
+              <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-sm bg-light-surface-container text-light-on-surface border border-light-outline-variant">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm">ARTIST &amp; WEBSITE DESIGNER</span>
+              </span>
+              <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">BENGALURU / REMOTE</span>
+            </div>
+
+            <!-- Stroke-by-stroke painted heading canvas + accessible H1 -->
+            <div class="relative">
+              <h1 class="sr-only">Rohith Acharya</h1>
+              <canvas id="hero-name-canvas" data-paint-text="ROHITH ACHARYA" data-paint-align="left" data-paint-colors="#C2410C,#0F766E,#292524" class="w-full block" aria-hidden="true"></canvas>
+              <p id="hero-name-fallback" hidden data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance">ROHITH ACHARYA</p>
+            </div>
+
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty">
+              I paint interfaces with code and pigment—crafting expressive websites, interactive canvas worlds, and tactile brand systems where every pixel feels handmade.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm">
+              <a href="#work" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Explore Selected Work</span>
+              </a>
+              <a href="#contact" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container transition-colors duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Commission a Project</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right: Portrait Canvas Painted from Photo Colors -->
+          <div class="lg:col-span-5 flex flex-col items-center lg:items-end gap-gutter-sm">
+            <div class="w-full max-w-sm rounded bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md shadow-sm">
+              <div class="relative w-full aspect-[4/5] rounded-sm overflow-hidden bg-light-surface-container-low">
+                <img id="portrait-source-img" src="https://lh3.googleusercontent.com/aida/ALJJyrCDIMA86Wa66UavEPJHc84xie84MgSEn85iM0-O2DMq5IP5o7wleM_UlJ5FjoZnvvmfb40FeDh0beJ99ZgUIHyQFKdWGg05ZJGNQbVhYZzhUCvwV0ZpIjKnWFgoULYgOw-54pplbhSLd3apZ-LPENESzddcubNPbPTlTLDaBjeTXCdWytRGBKtpJ92QkU7QNjvYQm3sqRHwIyOMQriYpy8rOi_cY7fYtwhy_oPz6eskA-Mbtw5Crfe8c8ei" alt="Portrait of Rohith Acharya, Artist and Website Designer" class="w-full h-full object-cover opacity-0 transition-opacity duration-surface-enter" data-stitch-original-src="a3361acae5456219===../../uploads/prof-pic-2-cbc9eb.png">
+                <canvas id="portrait-paint-canvas" aria-hidden="true" class="absolute inset-0 w-full h-full"></canvas>
+              </div>
+              <div class="pt-gutter-md flex items-center justify-between gap-gutter-sm">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">LIVE STUDY: PORTRAIT</span>
+                <span id="portrait-progress-label" data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary tabular-nums">PAINTING...</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- WORK SECTION -->
+      <section id="work" class="max-w-6xl mx-auto px-gutter-lg py-section border-t border-light-outline-variant">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-gutter-xl">
+          <div class="flex flex-col gap-gutter-sm">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-primary">01 / SELECTED WORK</span>
+            <h2 class="sr-only">Selected Work</h2>
+            <canvas id="work-heading-canvas" data-paint-text="Selected Work" data-paint-align="left" data-paint-colors="#0F766E,#C2410C,#292524" class="w-full max-w-md block" aria-hidden="true"></canvas>
+          </div>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant max-w-md text-pretty">
+            Four recent collaborations pairing handmade illustration and botanical geometry with fast, responsive front-end engineering.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+
+          <!-- Work Card 1 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md shadow-sm">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="w-full h-44 rounded-sm bg-light-surface-container-low border border-light-outline-variant overflow-hidden relative flex items-center justify-center">
+                <canvas class="work-thumb-canvas w-full h-full" data-motif="botanical" data-palette="#C2410C,#0F766E,#CA8A04" aria-hidden="true"></canvas>
+              </div>
+              <header class="flex items-start justify-between gap-gutter-sm">
+                <div class="flex flex-col gap-gutter-xs">
+                  <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Botanical Grid</h3>
+                  <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Editorial Web &amp; Gouache</p>
+                </div>
+                <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-sm bg-light-secondary-container text-light-on-secondary-container">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm tabular-nums">2025</span>
+                </span>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                An interactive flora archive for an independent publisher, combining hand-painted botanical specimens with a responsive CSS Grid reading room.
+              </p>
+            </div>
+            <div class="flex flex-wrap items-center gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary">HTML5 Canvas</span>
+              <span class="text-light-outline" aria-hidden="true">·</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Art Direction</span>
+            </div>
+          </article>
+
+          <!-- Work Card 2 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md shadow-sm">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="w-full h-44 rounded-sm bg-light-surface-container-low border border-light-outline-variant overflow-hidden relative flex items-center justify-center">
+                <canvas class="work-thumb-canvas w-full h-full" data-motif="waves" data-palette="#0F766E,#292524,#CA8A04" aria-hidden="true"></canvas>
+              </div>
+              <header class="flex items-start justify-between gap-gutter-sm">
+                <div class="flex flex-col gap-gutter-xs">
+                  <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Monsoon Ink</h3>
+                  <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Interactive Brand Experience</p>
+                </div>
+                <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-sm bg-light-secondary-container text-light-on-secondary-container">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm tabular-nums">2024</span>
+                </span>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                A sensory product launch site where ink washes ripple across the viewport in response to scroll velocity and touch gestures.
+              </p>
+            </div>
+            <div class="flex flex-wrap items-center gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary">Motion Design</span>
+              <span class="text-light-outline" aria-hidden="true">·</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Front-End</span>
+            </div>
+          </article>
+
+          <!-- Work Card 3 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md shadow-sm">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="w-full h-44 rounded-sm bg-light-surface-container-low border border-light-outline-variant overflow-hidden relative flex items-center justify-center">
+                <canvas class="work-thumb-canvas w-full h-full" data-motif="geometry" data-palette="#CA8A04,#C2410C,#292524" aria-hidden="true"></canvas>
+              </div>
+              <header class="flex items-start justify-between gap-gutter-sm">
+                <div class="flex flex-col gap-gutter-xs">
+                  <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Kala Studio System</h3>
+                  <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Design System &amp; Web App</p>
+                </div>
+                <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-sm bg-light-secondary-container text-light-on-secondary-container">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm tabular-nums">2024</span>
+                </span>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                A warm, accessible component library and storefront built for a collective of ceramicists and printmakers across South India.
+              </p>
+            </div>
+            <div class="flex flex-wrap items-center gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary">Design Tokens</span>
+              <span class="text-light-outline" aria-hidden="true">·</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">E-Commerce</span>
+            </div>
+          </article>
+
+          <!-- Work Card 4 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md shadow-sm">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="w-full h-44 rounded-sm bg-light-surface-container-low border border-light-outline-variant overflow-hidden relative flex items-center justify-center">
+                <canvas class="work-thumb-canvas w-full h-full" data-motif="strokes" data-palette="#292524,#C2410C,#0F766E" aria-hidden="true"></canvas>
+              </div>
+              <header class="flex items-start justify-between gap-gutter-sm">
+                <div class="flex flex-col gap-gutter-xs">
+                  <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Chitra Type Specimen</h3>
+                  <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Typography &amp; Canvas Toy</p>
+                </div>
+                <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-sm bg-light-secondary-container text-light-on-secondary-container">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm tabular-nums">2023</span>
+                </span>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                A playful browser-based lettering playground where visitors test display fonts by painting inside glyph outlines.
+              </p>
+            </div>
+            <div class="flex flex-wrap items-center gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary">Creative Coding</span>
+              <span class="text-light-outline" aria-hidden="true">·</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Illustration</span>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- STORY SECTION (Scroll-drawn Continuous Color-Blending Stroke Path) -->
+      <section id="story" class="relative max-w-6xl mx-auto px-gutter-lg py-section border-t border-light-outline-variant">
+        <div class="flex flex-col gap-gutter-sm mb-gutter-xl">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-primary">02 / THE JOURNEY</span>
+          <h2 class="sr-only">My Story</h2>
+          <canvas id="story-heading-canvas" data-paint-text="My Story" data-paint-align="left" data-paint-colors="#CA8A04,#C2410C,#0F766E" class="w-full max-w-sm block" aria-hidden="true"></canvas>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant max-w-prose text-pretty">
+            Scroll through four milestones—watch a single wet-paint brushstroke weave and blend between pigments as the story unfolds.
+          </p>
+        </div>
+
+        <!-- Story Path Canvas + Milestones Container -->
+        <div id="story-timeline" class="relative py-gutter-lg">
+          <canvas id="story-path-canvas" aria-hidden="true" class="absolute inset-0 w-full h-full pointer-events-none z-0"></canvas>
+
+          <div class="relative z-10 flex flex-col gap-gutter-xl">
+
+            <!-- Milestone 1 -->
+            <div class="story-milestone grid grid-cols-1 md:grid-cols-12 gap-gutter-md items-center" data-color="#C2410C">
+              <div class="md:col-span-5 md:col-start-1">
+                <article class="rounded bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg shadow-sm flex flex-col gap-gutter-sm">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-primary tabular-nums">2018</span>
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">CHAPTER 01</span>
+                  </div>
+                  <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Charcoal &amp; Sketchbooks</h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                    Started with gouache studies, botanical ink drawings, and oversized wall murals—learning how pigment weight and bristle texture carry emotion.
+                  </p>
+                </article>
+              </div>
+              <div class="hidden md:flex md:col-span-2 justify-center">
+                <span class="milestone-anchor w-4 h-4 rounded-full bg-pigment-terracotta border-2 border-light-surface-container-lowest shadow-sm"></span>
+              </div>
+            </div>
+
+            <!-- Milestone 2 -->
+            <div class="story-milestone grid grid-cols-1 md:grid-cols-12 gap-gutter-md items-center" data-color="#CA8A04">
+              <div class="hidden md:flex md:col-span-2 md:col-start-6 justify-center">
+                <span class="milestone-anchor w-4 h-4 rounded-full bg-pigment-ochre border-2 border-light-surface-container-lowest shadow-sm"></span>
+              </div>
+              <div class="md:col-span-5 md:col-start-8">
+                <article class="rounded bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg shadow-sm flex flex-col gap-gutter-sm">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-tertiary tabular-nums">2020</span>
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">CHAPTER 02</span>
+                  </div>
+                  <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">First Lines of Web Code</h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                    Discovered HTML, CSS, and the Canvas API—realizing a browser viewport could behave like stretched linen rather than a rigid spreadsheet.
+                  </p>
+                </article>
+              </div>
+            </div>
+
+            <!-- Milestone 3 -->
+            <div class="story-milestone grid grid-cols-1 md:grid-cols-12 gap-gutter-md items-center" data-color="#0F766E">
+              <div class="md:col-span-5 md:col-start-1">
+                <article class="rounded bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg shadow-sm flex flex-col gap-gutter-sm">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-secondary tabular-nums">2023</span>
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">CHAPTER 03</span>
+                  </div>
+                  <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Interactive Design Systems</h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                    Partnered with studios and startups to build expressive design systems, custom illustrations, and playful micro-interactions that convert.
+                  </p>
+                </article>
+              </div>
+              <div class="hidden md:flex md:col-span-2 justify-center">
+                <span class="milestone-anchor w-4 h-4 rounded-full bg-pigment-teal border-2 border-light-surface-container-lowest shadow-sm"></span>
+              </div>
+            </div>
+
+            <!-- Milestone 4 -->
+            <div class="story-milestone grid grid-cols-1 md:grid-cols-12 gap-gutter-md items-center" data-color="#292524">
+              <div class="hidden md:flex md:col-span-2 md:col-start-6 justify-center">
+                <span class="milestone-anchor w-4 h-4 rounded-full bg-pigment-espresso border-2 border-light-surface-container-lowest shadow-sm"></span>
+              </div>
+              <div class="md:col-span-5 md:col-start-8">
+                <article class="rounded bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg shadow-sm flex flex-col gap-gutter-sm">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface tabular-nums">NOW</span>
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">CHAPTER 04</span>
+                  </div>
+                  <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Rohith&#39;s Living Studio</h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                    Available for full-time roles and select freelance commissions—bringing fine-art sensibility and crisp engineering to ambitious teams.
+                  </p>
+                </article>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT SECTION -->
+      <section id="contact" class="max-w-6xl mx-auto px-gutter-lg py-section border-t border-light-outline-variant mb-16">
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded-lg bg-light-surface-container-low border border-light-outline-variant p-gutter-xl flex flex-col lg:flex-row lg:items-center justify-between gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-md max-w-xl">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-primary">03 / CONTACT</span>
+            <h2 class="sr-only">Let&#39;s Create Together</h2>
+            <canvas id="contact-heading-canvas" data-paint-text="Let&#39;s Create" data-paint-align="left" data-paint-colors="#C2410C,#CA8A04,#0F766E" class="w-full max-w-sm block" aria-hidden="true"></canvas>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty">
+              Looking for an artist who codes or a designer who paints? Reach out directly by phone or email to discuss roles, murals, or interactive web builds.
+            </p>
+          </div>
+
+          <div class="flex flex-col gap-gutter-md">
+            <a href="mailto:rohithrajkumaracharya@gmail.com" class="inline-flex items-center gap-gutter-md px-gutter-lg py-gutter-md rounded bg-light-surface-container-lowest border border-light-outline-variant hover:bg-light-surface-container transition-colors duration-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+              <span class="material-symbols-outlined text-light-primary" aria-hidden="true">mail</span>
+              <span class="flex flex-col">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">EMAIL</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">rohithrajkumaracharya@gmail.com</span>
+              </span>
+            </a>
+
+            <a href="tel:9449399228" class="inline-flex items-center gap-gutter-md px-gutter-lg py-gutter-md rounded bg-light-surface-container-lowest border border-light-outline-variant hover:bg-light-surface-container transition-colors duration-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+              <span class="material-symbols-outlined text-light-secondary" aria-hidden="true">call</span>
+              <span class="flex flex-col">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">PHONE</span>
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface tabular-nums">+91 94493 99228</span>
+              </span>
+            </a>
+          </div>
+        </article>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-light-outline-variant bg-light-surface-container-low py-gutter-lg px-gutter-lg">
+      <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-gutter-md">
+        <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">
+          ROHITH ACHARYA — HAND-PAINTED WITH HTML5 CANVAS
+        </p>
+        <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">
+          RAW LINEN ATELIER
+        </p>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Floating Visitor Studio Controls (Pause, Skip, Paint with Cursor) -->
+  <aside aria-label="Studio painting controls" class="fixed bottom-gutter-lg right-gutter-lg z-50 flex flex-wrap items-center justify-end gap-gutter-sm bg-light-surface-container-lowest border border-light-outline-variant rounded-full p-gutter-xs shadow-md">
+    <!-- Color Swatches (Visible when Paint with Cursor is active) -->
+    <div id="paint-palette-bar" hidden class="flex items-center gap-gutter-xs pl-gutter-sm pr-gutter-xs">
+      <button type="button" data-swatch="#C2410C" aria-label="Terracotta pigment" class="w-6 h-6 rounded-full bg-pigment-terracotta border-2 border-light-on-surface focus-visible:outline focus-visible:outline-2"></button>
+      <button type="button" data-swatch="#0F766E" aria-label="Teal pigment" class="w-6 h-6 rounded-full bg-pigment-teal border border-light-outline-variant focus-visible:outline focus-visible:outline-2"></button>
+      <button type="button" data-swatch="#CA8A04" aria-label="Ochre pigment" class="w-6 h-6 rounded-full bg-pigment-ochre border border-light-outline-variant focus-visible:outline focus-visible:outline-2"></button>
+      <button type="button" data-swatch="#292524" aria-label="Espresso pigment" class="w-6 h-6 rounded-full bg-pigment-espresso border border-light-outline-variant focus-visible:outline focus-visible:outline-2"></button>
+    </div>
+
+    <button id="btn-pause-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Pause brush painting" aria-pressed="false" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container text-light-on-surface hover:bg-light-surface-container-high transition-colors duration-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+      <span id="pause-icon" class="material-symbols-outlined text-title-md" aria-hidden="true">pause</span>
+    </button>
+
+    <button id="btn-skip-finished" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface hover:bg-light-surface-container-high transition-colors duration-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+      <span class="material-symbols-outlined text-body-md" aria-hidden="true">fast_forward</span>
+      <span data-design-text-token="label-sm" class="font-label text-label-sm">Skip</span>
+    </button>
+
+    <button id="btn-paint-cursor" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" aria-pressed="false" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+      <span class="material-symbols-outlined text-body-md" aria-hidden="true">brush</span>
+      <span id="paint-btn-label" data-design-text-token="label-sm" class="font-label text-label-sm">Paint</span>
+    </button>
+  </aside>
+
+  <script>
+    (function () {
+      'use strict';
+
+      const reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const isMobile = window.innerWidth < 768;
+
+      const state = {
+        paused: false,
+        skipped: reducedMotion,
+        paintMode: false,
+        activeColor: '#C2410C',
+        pointerDown: false,
+        lastPointer: null
+      };
+
+      // --- Utility: Color Parsing & Manipulation ---
+      function hexToRgb(hex) {
+        const clean = hex.replace('#', '');
+        const num = parseInt(clean, 16);
+        return {
+          r: (num >> 16) & 255,
+          g: (num >> 8) & 255,
+          b: num & 255
+        };
+      }
+
+      function jitterColor(rgb, amount) {
+        const clamp = (v) => Math.max(0, Math.min(255, Math.round(v)));
+        const d = (Math.random() - 0.5) * 2 * amount;
+        return {
+          r: clamp(rgb.r + d + (Math.random() - 0.5) * 8),
+          g: clamp(rgb.g + d + (Math.random() - 0.5) * 8),
+          b: clamp(rgb.b + d + (Math.random() - 0.5) * 8)
+        };
+      }
+
+      function lerpColor(c1, c2, t) {
+        return {
+          r: Math.round(c1.r + (c2.r - c1.r) * t),
+          g: Math.round(c1.g + (c2.g - c1.g) * t),
+          b: Math.round(c1.b + (c2.b - c1.b) * t)
+        };
+      }
+
+      function rgbStr(c, a) {
+        return a !== undefined ? `rgba(${c.r},${c.g},${c.b},${a})` : `rgb(${c.r},${c.g},${c.b})`;
+      }
+
+      // =========================================================================
+      // STAGE 1: WET-PAINT BRISTLE ENGINE & LINEN TEXTURE
+      // =========================================================================
+      function drawWetBristleSegment(ctx, x1, y1, x2, y2, width, baseRgb, bristlesCount) {
+        const dx = x2 - x1;
+        const dy = y2 - y1;
+        const dist = Math.hypot(dx, dy);
+        if (dist < 0.5) return;
+
+        const angle = Math.atan2(dy, dx);
+        const nx = -Math.sin(angle);
+        const ny = Math.cos(angle);
+        const count = bristlesCount || (isMobile ? 9 : 14);
+
+        // Subtle impasto shadow underneath wet paint
+        ctx.save();
+        ctx.lineCap = 'round';
+        ctx.strokeStyle = 'rgba(41, 37, 36, 0.08)';
+        ctx.lineWidth = width * 1.04;
+        ctx.beginPath();
+        ctx.moveTo(x1 + 1.5, y1 + 2);
+        ctx.lineTo(x2 + 1.5, y2 + 2);
+        ctx.stroke();
+
+        // Individual bristles with slight color variation
+        for (let i = 0; i < count; i++) {
+          const frac = (i / (count - 1)) - 0.5;
+          const offset = frac * width * 0.85;
+          const ox = nx * offset;
+          const oy = ny * offset;
+          const bRgb = jitterColor(baseRgb, 16);
+          const bWidth = Math.max(1, (width / count) * (1.2 + Math.random() * 0.7));
+          const alpha = 0.68 + Math.random() * 0.28;
+
+          ctx.strokeStyle = rgbStr(bRgb, alpha);
+          ctx.lineWidth = bWidth;
+          ctx.beginPath();
+          ctx.moveTo(x1 + ox, y1 + oy);
+          ctx.lineTo(x2 + ox, y2 + oy);
+          ctx.stroke();
+        }
+
+        // Wet-paint specular highlight ridge
+        const hiRgb = {
+          r: Math.min(255, baseRgb.r + 45),
+          g: Math.min(255, baseRgb.g + 45),
+          b: Math.min(255, baseRgb.b + 45)
+        };
+        ctx.strokeStyle = rgbStr(hiRgb, 0.24);
+        ctx.lineWidth = Math.max(1, width * 0.14);
+        ctx.beginPath();
+        ctx.moveTo(x1 - nx * width * 0.25, y1 - ny * width * 0.25);
+        ctx.lineTo(x2 - nx * width * 0.25, y2 - ny * width * 0.25);
+        ctx.stroke();
+        ctx.restore();
+      }
+
+      // Draw a realistic angled artist brush with soft shadow on the top overlay canvas
+      function drawAnimatedBrush(ctx, x, y, angle, colorHex, scale) {
+        const s = scale || 1;
+        ctx.save();
+        ctx.translate(x, y);
+        ctx.rotate(angle - Math.PI * 0.35);
+        ctx.scale(s, s);
+
+        // Soft shadow under flying brush
+        ctx.shadowColor = 'rgba(41, 37, 36, 0.22)';
+        ctx.shadowBlur = 14;
+        ctx.shadowOffsetX = 6;
+        ctx.shadowOffsetY = 10;
+
+        // Wooden handle
+        ctx.fillStyle = '#8B5A2B';
+        ctx.beginPath();
+        ctx.moveTo(-4, -18);
+        ctx.lineTo(4, -18);
+        ctx.lineTo(2.5, -88);
+        ctx.lineTo(-2.5, -88);
+        ctx.closePath();
+        ctx.fill();
+
+        // Metal ferrule
+        ctx.shadowColor = 'transparent';
+        ctx.fillStyle = '#D6D3D1';
+        ctx.fillRect(-5, -20, 10, 12);
+
+        // Bristle tip dipped in active pigment
+        ctx.fillStyle = '#44403C';
+        ctx.beginPath();
+        ctx.moveTo(-5, -8);
+        ctx.lineTo(5, -8);
+        ctx.lineTo(3.5, 4);
+        ctx.lineTo(-3.5, 4);
+        ctx.closePath();
+        ctx.fill();
+
+        ctx.fillStyle = colorHex;
+        ctx.beginPath();
+        ctx.moveTo(-4, -1);
+        ctx.lineTo(4, -1);
+        ctx.lineTo(0, 7);
+        ctx.closePath();
+        ctx.fill();
+
+        ctx.restore();
+      }
+
+      // Setup full-screen background linen texture & ambient motif
+      const bgCanvas = document.getElementById('studio-bg-canvas');
+      const paintCanvas = document.getElementById('studio-paint-canvas');
+      const brushCanvas = document.getElementById('studio-brush-canvas');
+      const bgCtx = bgCanvas.getContext('2d');
+      const paintCtx = paintCanvas.getContext('2d');
+      const brushCtx = brushCanvas.getContext('2d');
+
+      function resizeStudioCanvases() {
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        const w = window.innerWidth;
+        const h = window.innerHeight;
+        [bgCanvas, paintCanvas, brushCanvas].forEach((c) => {
+          c.width = w * dpr;
+          c.height = h * dpr;
+          c.getContext('2d').setTransform(dpr, 0, 0, dpr, 0, 0);
+        });
+        renderLinenTexture(w, h);
+      }
+
+      function renderLinenTexture(w, h) {
+        bgCtx.fillStyle = '#F5EFE6';
+        bgCtx.fillRect(0, 0, w, h);
+
+        // Subtle cross-hatch raw linen weave
+        bgCtx.strokeStyle = 'rgba(141, 113, 104, 0.045)';
+        bgCtx.lineWidth = 1;
+        const step = isMobile ? 10 : 8;
+        bgCtx.beginPath();
+        for (let x = 0; x < w; x += step) {
+          bgCtx.moveTo(x, 0);
+          bgCtx.lineTo(x, h);
+        }
+        for (let y = 0; y < h; y += step) {
+          bgCtx.moveTo(0, y);
+          bgCtx.lineTo(w, y);
+        }
+        bgCtx.stroke();
+      }
+
+      // 8-12 Flying Brushes (5-6 on mobile) painting ambient botanical-geometric accents
+      const BRUSH_COUNT = isMobile ? 6 : 10;
+      const STUDIO_PALETTE = ['#C2410C', '#0F766E', '#CA8A04', '#292524'];
+      const flyingBrushes = [];
+
+      function initFlyingBrushes() {
+        flyingBrushes.length = 0;
+        const w = window.innerWidth;
+        const h = window.innerHeight;
+        for (let i = 0; i < BRUSH_COUNT; i++) {
+          const color = STUDIO_PALETTE[i % STUDIO_PALETTE.length];
+          const startX = Math.random() * w;
+          const startY = Math.random() * h;
+          flyingBrushes.push({
+            id: i,
+            color: color,
+            rgb: hexToRgb(color),
+            x: startX,
+            y: startY,
+            prevX: startX,
+            prevY: startY,
+            targetX: Math.random() * w,
+            targetY: Math.random() * h,
+            angle: Math.random() * Math.PI * 2,
+            width: isMobile ? 8 + Math.random() * 6 : 10 + Math.random() * 10,
+            life: 0,
+            maxLife: 110 + Math.floor(Math.random() * 100),
+            done: false
+          });
+        }
+      }
+
+      function stepFlyingBrushes() {
+        const w = window.innerWidth;
+        const h = window.innerHeight;
+        let anyActive = false;
+
+        for (let i = 0; i < flyingBrushes.length; i++) {
+          const b = flyingBrushes[i];
+          if (b.done) continue;
+          anyActive = true;
+          b.life++;
+
+          b.prevX = b.x;
+          b.prevY = b.y;
+
+          const dx = b.targetX - b.x;
+          const dy = b.targetY - b.y;
+          const dist = Math.hypot(dx, dy);
+
+          if (dist < 18) {
+            b.targetX = 40 + Math.random() * (w - 80);
+            b.targetY = 40 + Math.random() * (h - 80);
+          }
+
+          const speed = isMobile ? 3.5 : 4.5;
+          const desiredAngle = Math.atan2(dy, dx);
+          b.angle += (desiredAngle - b.angle) * 0.12;
+          b.x += Math.cos(b.angle) * speed;
+          b.y += Math.sin(b.angle) * speed;
+
+          // Paint light botanical/studio wash strokes in margins
+          if (b.life > 12 && b.life < b.maxLife - 15) {
+            const inMargin = b.x < w * 0.14 || b.x > w * 0.86 || b.y < h * 0.15;
+            if (inMargin) {
+              drawWetBristleSegment(paintCtx, b.prevX, b.prevY, b.x, b.y, b.width, b.rgb, isMobile ? 6 : 10);
+            }
+          }
+
+          // Fade out brush after completing its pass
+          const fadeOut = b.life > b.maxLife - 20 ? Math.max(0, (b.maxLife - b.life) / 20) : 1;
+          if (fadeOut > 0.05) {
+            drawAnimatedBrush(brushCtx, b.x, b.y, b.angle, b.color, 0.85 * fadeOut);
+          }
+
+          if (b.life >= b.maxLife) {
+            b.done = true;
+          }
+        }
+        return anyActive;
+      }
+
+      // =========================================================================
+      // STAGE 2: STROKE-BY-STROKE LETTER FILLING FOR NAME & HEADINGS
+      // =========================================================================
+      const headingPainters = [];
+
+      function setupHeadingPainter(canvasId, fontSizeDesktop, fontSizeMobile) {
+        const canvas = document.getElementById(canvasId);
+        if (!canvas) return;
+        const text = canvas.getAttribute('data-paint-text') || '';
+        const colors = (canvas.getAttribute('data-paint-colors') || '#C2410C,#0F766E').split(',');
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+
+        const parentWidth = canvas.parentElement.clientWidth || 600;
+        let fontSize = isMobile ? fontSizeMobile : Math.min(fontSizeDesktop, Math.floor(parentWidth / (text.length * 0.56)));
+        const tempCtx = document.createElement('canvas').getContext('2d');
+        const words = text.split(' ');
+        // Ensure longest word fits cleanly inside parentWidth
+        while (fontSize > 20) {
+          tempCtx.font = `800 ${fontSize}px "Syne", sans-serif`;
+          const maxWordW = Math.max(...words.map((w) => tempCtx.measureText(w).width));
+          if (maxWordW <= parentWidth - 12) break;
+          fontSize -= 2;
+        }
+        const lineHeight = Math.round(fontSize * 1.14);
+        tempCtx.font = `800 ${fontSize}px "Syne", sans-serif`;
+        const lines = [];
+        let currentLine = words[0];
+        for (let i = 1; i < words.length; i++) {
+          const testLine = currentLine + ' ' + words[i];
+          if (tempCtx.measureText(testLine).width > parentWidth - 8) {
+            lines.push(currentLine);
+            currentLine = words[i];
+          } else {
+            currentLine = testLine;
+          }
+        }
+        lines.push(currentLine);
+
+        const totalHeight = lines.length * lineHeight + 12;
+        canvas.style.height = totalHeight + 'px';
+        canvas.width = parentWidth * dpr;
+        canvas.height = totalHeight * dpr;
+
+        const ctx = canvas.getContext('2d');
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+        // Create offscreen mask of the letter interiors
+        const maskCanvas = document.createElement('canvas');
+        maskCanvas.width = parentWidth;
+        maskCanvas.height = totalHeight;
+        const mCtx = maskCanvas.getContext('2d');
+        mCtx.font = `800 ${fontSize}px "Syne", sans-serif`;
+        mCtx.textBaseline = 'top';
+        mCtx.fillStyle = '#000000';
+        lines.forEach((line, idx) => {
+          mCtx.fillText(line, 2, 4 + idx * lineHeight);
+        });
+
+        // Sample interior pixels to generate stroke paths inside the letters
+        const imgData = mCtx.getImageData(0, 0, parentWidth, totalHeight).data;
+        const strokes = [];
+        const stepY = isMobile ? 5 : 4;
+        const stepX = isMobile ? 8 : 6;
+
+        for (let y = 2; y < totalHeight; y += stepY) {
+          let inLetter = false;
+          let startX = 0;
+          for (let x = 0; x < parentWidth; x += 2) {
+            const alpha = imgData[(y * parentWidth + x) * 4 + 3];
+            if (alpha > 128 && !inLetter) {
+              inLetter = true;
+              startX = x;
+            } else if ((alpha <= 128 || x >= parentWidth - 2) && inLetter) {
+              inLetter = false;
+              const segLen = x - startX;
+              if (segLen > 3) {
+                const cIdx = Math.floor((startX / parentWidth) * colors.length) % colors.length;
+                strokes.push({
+                  x1: startX,
+                  y1: y + (Math.random() - 0.5) * 2,
+                  x2: x,
+                  y2: y + (Math.random() - 0.5) * 2,
+                  color: colors[cIdx],
+                  rgb: hexToRgb(colors[cIdx]),
+                  width: stepY * 1.45
+                });
+              }
+            }
+          }
+        }
+
+        // Sort strokes left-to-right with slight organic sweep
+        strokes.sort((a, b) => (a.x1 + a.y1 * 0.4) - (b.x1 + b.y1 * 0.4));
+
+        headingPainters.push({
+          canvas,
+          ctx,
+          maskCanvas,
+          lines,
+          fontSize,
+          lineHeight,
+          width: parentWidth,
+          height: totalHeight,
+          strokes,
+          cursor: 0,
+          done: false
+        });
+      }
+
+      function stepHeadingPainters() {
+        let anyActive = false;
+        const perFrame = isMobile ? 10 : 18;
+        for (const hp of headingPainters) {
+          if (hp.done) continue;
+          anyActive = true;
+          const ctx = hp.ctx;
+          ctx.save();
+
+          // Draw subtle pencil/sketch outline of letters first
+          if (hp.cursor === 0) {
+            ctx.font = `800 ${hp.fontSize}px "Syne", sans-serif`;
+            ctx.textBaseline = 'top';
+            ctx.strokeStyle = 'rgba(41, 37, 36, 0.16)';
+            ctx.lineWidth = 1;
+            hp.lines.forEach((line, idx) => {
+              ctx.strokeText(line, 2, 4 + idx * hp.lineHeight);
+            });
+          }
+
+          // Clip to letter shapes using mask
+          for (let k = 0; k < perFrame && hp.cursor < hp.strokes.length; k++) {
+            const st = hp.strokes[hp.cursor++];
+            drawWetBristleSegment(ctx, st.x1, st.y1, st.x2, st.y2, st.width, st.rgb, 5);
+          }
+
+          // Enforce clean letter edges via destination-in mask
+          ctx.globalCompositeOperation = 'destination-in';
+          ctx.drawImage(hp.maskCanvas, 0, 0, hp.width, hp.height);
+          ctx.restore();
+
+          if (hp.cursor >= hp.strokes.length) {
+            hp.done = true;
+          }
+        }
+        return anyActive;
+      }
+
+      function finishAllHeadingsImmediately() {
+        for (const hp of headingPainters) {
+          if (hp.done) continue;
+          const ctx = hp.ctx;
+          ctx.save();
+          while (hp.cursor < hp.strokes.length) {
+            const st = hp.strokes[hp.cursor++];
+            drawWetBristleSegment(ctx, st.x1, st.y1, st.x2, st.y2, st.width, st.rgb, 5);
+          }
+          ctx.globalCompositeOperation = 'destination-in';
+          ctx.drawImage(hp.maskCanvas, 0, 0, hp.width, hp.height);
+          ctx.restore();
+          hp.done = true;
+        }
+      }
+
+      // =========================================================================
+      // STAGE 3: PORTRAIT PHOTO REVEAL VIA COLOR-SAMPLED SHORT BRUSH STROKES
+      // =========================================================================
+      const portraitState = {
+        canvas: document.getElementById('portrait-paint-canvas'),
+        img: document.getElementById('portrait-source-img'),
+        label: document.getElementById('portrait-progress-label'),
+        strokes: [],
+        cursor: 0,
+        ready: false,
+        done: false
+      };
+
+      function initPortraitPainter() {
+        const img = portraitState.img;
+        const canvas = portraitState.canvas;
+        if (!img || !canvas) return;
+
+        const buildStrokes = () => {
+          const w = canvas.parentElement.clientWidth || 320;
+          const h = canvas.parentElement.clientHeight || 400;
+          const dpr = Math.min(window.devicePixelRatio || 1, 2);
+          canvas.width = w * dpr;
+          canvas.height = h * dpr;
+          const ctx = canvas.getContext('2d');
+          ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+          // Sample image pixels from offscreen canvas
+          const sampleCanvas = document.createElement('canvas');
+          sampleCanvas.width = w;
+          sampleCanvas.height = h;
+          const sCtx = sampleCanvas.getContext('2d');
+
+          // Cover-fit calculation
+          const imgRatio = img.naturalWidth / img.naturalHeight;
+          const boxRatio = w / h;
+          let sx = 0, sy = 0, sw = img.naturalWidth, sh = img.naturalHeight;
+          if (imgRatio > boxRatio) {
+            sw = img.naturalHeight * boxRatio;
+            sx = (img.naturalWidth - sw) / 2;
+          } else {
+            sh = img.naturalWidth / boxRatio;
+            sy = (img.naturalHeight - sh) / 2;
+          }
+          sCtx.drawImage(img, sx, sy, sw, sh, 0, 0, w, h);
+
+          let pixels = null;
+          try {
+            pixels = sCtx.getImageData(0, 0, w, h).data;
+          } catch (e) {
+            // Fallback if tainted
+            img.classList.remove('opacity-0');
+            portraitState.done = true;
+            portraitState.label.textContent = 'COMPLETE';
+            return;
+          }
+
+          portraitState.strokes = [];
+          // Coarse underpainting pass + fine detail pass
+          const passes = isMobile
+            ? [{ step: 14, len: 20, width: 13 }, { step: 8, len: 11, width: 7 }]
+            : [{ step: 14, len: 22, width: 14 }, { step: 7, len: 12, width: 7 }, { step: 5, len: 7, width: 4.5 }];
+
+          passes.forEach((pass) => {
+            const pts = [];
+            for (let y = 4; y < h - 4; y += pass.step) {
+              for (let x = 4; x < w - 4; x += pass.step) {
+                const jx = Math.min(w - 1, Math.max(0, Math.round(x + (Math.random() - 0.5) * pass.step * 0.7)));
+                const jy = Math.min(h - 1, Math.max(0, Math.round(y + (Math.random() - 0.5) * pass.step * 0.7)));
+                const idx = (jy * w + jx) * 4;
+                const r = pixels[idx];
+                const g = pixels[idx + 1];
+                const b = pixels[idx + 2];
+                const a = pixels[idx + 3];
+                if (a > 20) {
+                  const angle = (Math.random() - 0.5) * 1.1 - 0.4;
+                  pts.push({
+                    x1: jx - Math.cos(angle) * pass.len * 0.5,
+                    y1: jy - Math.sin(angle) * pass.len * 0.5,
+                    x2: jx + Math.cos(angle) * pass.len * 0.5,
+                    y2: jy + Math.sin(angle) * pass.len * 0.5,
+                    width: pass.width,
+                    rgb: { r, g, b }
+                  });
+                }
+              }
+            }
+            // Shuffle within each pass for organic appearance
+            for (let i = pts.length - 1; i > 0; i--) {
+              const j = Math.floor(Math.random() * (i + 1));
+              const tmp = pts[i];
+              pts[i] = pts[j];
+              pts[j] = tmp;
+            }
+            portraitState.strokes.push(...pts);
+          });
+
+          portraitState.ready = true;
+          if (state.skipped) {
+            finishPortraitImmediately();
+          }
+        };
+
+        if (img.complete && img.naturalWidth > 0) {
+          buildStrokes();
+        } else {
+          img.addEventListener('load', buildStrokes);
+        }
+      }
+
+      function stepPortraitPainter() {
+        if (!portraitState.ready || portraitState.done) return false;
+        const ctx = portraitState.canvas.getContext('2d');
+        const batch = isMobile ? 16 : 28;
+        for (let i = 0; i < batch && portraitState.cursor < portraitState.strokes.length; i++) {
+          const st = portraitState.strokes[portraitState.cursor++];
+          drawWetBristleSegment(ctx, st.x1, st.y1, st.x2, st.y2, st.width, st.rgb, 6);
+        }
+        const pct = Math.min(100, Math.round((portraitState.cursor / portraitState.strokes.length) * 100));
+        if (portraitState.label) {
+          portraitState.label.textContent = pct >= 100 ? 'COMPLETE' : `PAINTING ${pct}%`;
+        }
+        if (portraitState.cursor >= portraitState.strokes.length) {
+          portraitState.done = true;
+        }
+        return true;
+      }
+
+      function finishPortraitImmediately() {
+        if (!portraitState.ready) {
+          portraitState.img.classList.remove('opacity-0');
+          portraitState.done = true;
+          if (portraitState.label) portraitState.label.textContent = 'COMPLETE';
+          return;
+        }
+        const ctx = portraitState.canvas.getContext('2d');
+        while (portraitState.cursor < portraitState.strokes.length) {
+          const st = portraitState.strokes[portraitState.cursor++];
+          drawWetBristleSegment(ctx, st.x1, st.y1, st.x2, st.y2, st.width, st.rgb, 6);
+        }
+        portraitState.done = true;
+        if (portraitState.label) portraitState.label.textContent = 'COMPLETE';
+      }
+
+      // =========================================================================
+      // WORK THUMBNAIL MOTIFS (Botanical, Waves, Geometry, Strokes)
+      // =========================================================================
+      function renderWorkThumbnails() {
+        const thumbs = document.querySelectorAll('.work-thumb-canvas');
+        thumbs.forEach((canvas) => {
+          const w = canvas.parentElement.clientWidth || 400;
+          const h = canvas.parentElement.clientHeight || 176;
+          const dpr = Math.min(window.devicePixelRatio || 1, 2);
+          canvas.width = w * dpr;
+          canvas.height = h * dpr;
+          const ctx = canvas.getContext('2d');
+          ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+          const palette = (canvas.getAttribute('data-palette') || '#C2410C,#0F766E,#CA8A04').split(',').map(hexToRgb);
+          const motif = canvas.getAttribute('data-motif');
+
+          if (motif === 'botanical') {
+            for (let i = 0; i < 14; i++) {
+              const x = 40 + i * ((w - 80) / 13);
+              const y = h * 0.78 - Math.sin(i * 0.45) * 45;
+              drawWetBristleSegment(ctx, x, h * 0.9, x + (Math.random() - 0.5) * 28, y, 12, palette[i % palette.length], 8);
+            }
+          } else if (motif === 'waves') {
+            for (let row = 0; row < 4; row++) {
+              const baseY = 36 + row * 32;
+              for (let x = 20; x < w - 30; x += 18) {
+                const y1 = baseY + Math.sin(x * 0.03 + row) * 14;
+                const y2 = baseY + Math.sin((x + 18) * 0.03 + row) * 14;
+                drawWetBristleSegment(ctx, x, y1, x + 18, y2, 13, palette[row % palette.length], 8);
+              }
+            }
+          } else if (motif === 'geometry') {
+            drawWetBristleSegment(ctx, 45, 40, w - 45, 40, 16, palette[0], 10);
+            drawWetBristleSegment(ctx, w * 0.3, 40, w * 0.3, h - 30, 16, palette[1], 10);
+            drawWetBristleSegment(ctx, w * 0.65, 30, w - 50, h - 30, 18, palette[2], 10);
+          } else {
+            for (let i = 0; i < 9; i++) {
+              const x1 = 35 + i * ((w - 70) / 8);
+              drawWetBristleSegment(ctx, x1, 35, x1 + 25, h - 35, 14, palette[i % palette.length], 9);
+            }
+          }
+        });
+      }
+
+      // =========================================================================
+      // STAGE 4: STORY SECTION — CONTINUOUS SCROLL-DRIVEN COLOR-BLENDING STROKE
+      // =========================================================================
+      const storyCanvas = document.getElementById('story-path-canvas');
+      const storyTimeline = document.getElementById('story-timeline');
+      const milestoneEls = Array.from(document.querySelectorAll('.story-milestone'));
+      let storyPoints = [];
+      let lastDrawnStoryIndex = 0;
+
+      function buildStoryPath() {
+        if (!storyCanvas || !storyTimeline) return;
+        const rect = storyTimeline.getBoundingClientRect();
+        const w = rect.width;
+        const h = rect.height;
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        storyCanvas.width = w * dpr;
+        storyCanvas.height = h * dpr;
+        const ctx = storyCanvas.getContext('2d');
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+        // Compute anchor points through the 4 milestones
+        const anchors = milestoneEls.map((el, idx) => {
+          const elRect = el.getBoundingClientRect();
+          const relY = (elRect.top - rect.top) + elRect.height * 0.5;
+          const relX = isMobile
+            ? (idx % 2 === 0 ? w * 0.12 : w * 0.88)
+            : w * 0.5 + (idx % 2 === 0 ? -45 : 45);
+          return {
+            x: relX,
+            y: relY,
+            rgb: hexToRgb(el.getAttribute('data-color') || '#C2410C')
+          };
+        });
+
+        storyPoints = [];
+        const samplesPerSegment = 45;
+        for (let i = 0; i < anchors.length - 1; i++) {
+          const p0 = anchors[i];
+          const p1 = anchors[i + 1];
+          const midY = (p0.y + p1.y) * 0.5;
+          const cp1x = p0.x + (i % 2 === 0 ? 110 : -110);
+          const cp2x = p1.x + (i % 2 === 0 ? -110 : 110);
+
+          for (let s = 0; s <= samplesPerSegment; s++) {
+            const t = s / samplesPerSegment;
+            const inv = 1 - t;
+            const x = inv * inv * inv * p0.x + 3 * inv * inv * t * cp1x + 3 * inv * t * t * cp2x + t * t * t * p1.x;
+            const y = inv * inv * inv * p0.y + 3 * inv * inv * t * midY + 3 * inv * t * t * midY + t * t * t * p1.y;
+            storyPoints.push({
+              x,
+              y,
+              rgb: lerpColor(p0.rgb, p1.rgb, t)
+            });
+          }
+        }
+        lastDrawnStoryIndex = 0;
+        if (state.skipped) {
+          drawStoryUpTo(1);
+        } else {
+          updateStoryScrollProgress();
+        }
+      }
+
+      function drawStoryUpTo(progress) {
+        if (!storyPoints.length) return;
+        const ctx = storyCanvas.getContext('2d');
+        const targetIdx = Math.min(storyPoints.length - 1, Math.floor(progress * (storyPoints.length - 1)));
+        while (lastDrawnStoryIndex < targetIdx) {
+          const pA = storyPoints[lastDrawnStoryIndex];
+          const pB = storyPoints[lastDrawnStoryIndex + 1];
+          drawWetBristleSegment(ctx, pA.x, pA.y, pB.x, pB.y, isMobile ? 14 : 20, pA.rgb, isMobile ? 8 : 12);
+          lastDrawnStoryIndex++;
+        }
+      }
+
+      function updateStoryScrollProgress() {
+        if (state.skipped) {
+          drawStoryUpTo(1);
+          return;
+        }
+        const rect = storyTimeline.getBoundingClientRect();
+        const vh = window.innerHeight;
+        const raw = (vh * 0.72 - rect.top) / Math.max(1, rect.height * 0.85);
+        const clamped = Math.max(0.08, Math.min(1, raw));
+        drawStoryUpTo(clamped);
+      }
+
+      window.addEventListener('scroll', updateStoryScrollProgress, { passive: true });
+
+      // =========================================================================
+      // VISITOR CONTROLS: PAUSE, SKIP TO FINISHED, PAINT WITH CURSOR
+      // =========================================================================
+      const btnPause = document.getElementById('btn-pause-toggle');
+      const pauseIcon = document.getElementById('pause-icon');
+      const btnSkip = document.getElementById('btn-skip-finished');
+      const btnPaint = document.getElementById('btn-paint-cursor');
+      const paintBtnLabel = document.getElementById('paint-btn-label');
+      const paletteBar = document.getElementById('paint-palette-bar');
+      const liveDot = document.getElementById('studio-live-dot');
+
+      btnPause.addEventListener('click', () => {
+        state.paused = !state.paused;
+        btnPause.setAttribute('aria-pressed', String(state.paused));
+        pauseIcon.textContent = state.paused ? 'play_arrow' : 'pause';
+        btnPause.setAttribute('aria-label', state.paused ? 'Resume brush painting' : 'Pause brush painting');
+        if (liveDot) {
+          liveDot.classList.toggle('bg-light-outline', state.paused);
+          liveDot.classList.toggle('bg-light-primary', !state.paused);
+        }
+      });
+
+      function skipToFinished() {
+        state.skipped = true;
+        state.paused = false;
+        brushCtx.clearRect(0, 0, window.innerWidth, window.innerHeight);
+        flyingBrushes.forEach((b) => { b.done = true; });
+        finishAllHeadingsImmediately();
+        finishPortraitImmediately();
+        drawStoryUpTo(1);
+        if (liveDot) {
+          liveDot.classList.remove('bg-light-primary');
+          liveDot.classList.add('bg-light-secondary');
+        }
+      }
+
+      btnSkip.addEventListener('click', skipToFinished);
+
+      btnPaint.addEventListener('click', () => {
+        state.paintMode = !state.paintMode;
+        btnPaint.setAttribute('aria-pressed', String(state.paintMode));
+        document.body.classList.toggle('paint-cursor-active', state.paintMode);
+        paletteBar.hidden = !state.paintMode;
+        paintBtnLabel.textContent = state.paintMode ? 'Painting On' : 'Paint';
+      });
+
+      // Swatch selection
+      document.querySelectorAll('[data-swatch]').forEach((sw) => {
+        sw.addEventListener('click', () => {
+          state.activeColor = sw.getAttribute('data-swatch');
+          document.querySelectorAll('[data-swatch]').forEach((other) => {
+            other.classList.remove('border-2', 'border-light-on-surface');
+            other.classList.add('border', 'border-light-outline-variant');
+          });
+          sw.classList.remove('border', 'border-light-outline-variant');
+          sw.classList.add('border-2', 'border-light-on-surface');
+        });
+      });
+
+      // Pointer painting when Paint Mode is active
+      window.addEventListener('pointerdown', (e) => {
+        if (!state.paintMode) return;
+        if (e.target.closest('aside, a, button')) return;
+        state.pointerDown = true;
+        state.lastPointer = { x: e.clientX, y: e.clientY };
+      });
+
+      window.addEventListener('pointermove', (e) => {
+        if (!state.paintMode || !state.pointerDown || !state.lastPointer) return;
+        const rgb = hexToRgb(state.activeColor);
+        drawWetBristleSegment(
+          paintCtx,
+          state.lastPointer.x,
+          state.lastPointer.y,
+          e.clientX,
+          e.clientY,
+          isMobile ? 14 : 18,
+          rgb,
+          isMobile ? 8 : 12
+        );
+        state.lastPointer = { x: e.clientX, y: e.clientY };
+      });
+
+      window.addEventListener('pointerup', () => {
+        state.pointerDown = false;
+        state.lastPointer = null;
+      });
+
+      // =========================================================================
+      // MAIN ANIMATION LOOP
+      // =========================================================================
+      function tick() {
+        if (!state.paused && !state.skipped) {
+          brushCtx.clearRect(0, 0, window.innerWidth, window.innerHeight);
+          stepFlyingBrushes();
+          stepHeadingPainters();
+          stepPortraitPainter();
+        }
+        requestAnimationFrame(tick);
+      }
+
+      // Initialize all stages
+      function initStudio() {
+        resizeStudioCanvases();
+        initFlyingBrushes();
+        headingPainters.length = 0;
+        setupHeadingPainter('hero-name-canvas', 64, 34);
+        setupHeadingPainter('work-heading-canvas', 40, 28);
+        setupHeadingPainter('story-heading-canvas', 40, 28);
+        setupHeadingPainter('contact-heading-canvas', 40, 28);
+        renderWorkThumbnails();
+        initPortraitPainter();
+        buildStoryPath();
+
+        if (reducedMotion) {
+          skipToFinished();
+        } else {
+          requestAnimationFrame(tick);
+        }
+      }
+
+      if (document.fonts && document.fonts.ready) {
+        document.fonts.ready.then(initStudio);
+      } else {
+        window.addEventListener('load', initStudio);
+      }
+
+      let resizeTimer = null;
+      window.addEventListener('resize', () => {
+        clearTimeout(resizeTimer);
+        resizeTimer = setTimeout(() => {
+          resizeStudioCanvases();
+          buildStoryPath();
+        }, 180);
+      });
+    })();
+  </script>
+
+
+</body></html>
